@@ -1,11 +1,13 @@
 Here be a guide.
-1. Download the Community Edition of IDEA (it's the free one).
 
+Installing IntelliJ IDEA
+
+1. We recommend the Community version of IDEA (it's the free one).
 
 ![Screenshot 2024-08-31 at 09-34-39 Download IntelliJ IDEA – The Leading Java and Kotlin IDE copy](https://github.com/user-attachments/assets/d85e2a3c-9001-435b-8e8a-ea4646723505)
 
 2. 
-Click on Get From VCS
+Click on Get From VCS. If you already have other projects in IDEA, go to File > New > Project from Version Control.
 
 ![Screenshot_20240831_093827](https://github.com/user-attachments/assets/3a397ab2-8df7-4190-9aa3-336b6542889b)
 
